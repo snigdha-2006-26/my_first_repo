@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bookstore</title>
+</head>
+<body>
+  <h1>📚 Bookstore</h1>
+  <div id="book-list"></div>
+
+  <h2>🛒 Cart</h2>
+  <div id="cart"></div>
+  <p id="total">Total: ₹0</p>
+
+  <script type="module">
+    import { displayBooks } from './bookList.js';
+    import { renderCart } from './ui.js';
+    import { cart } from './cart.js';
+
+    displayBooks();
+    renderCart(cart);
+  </script>
+</body>
+</html>
